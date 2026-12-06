@@ -50,3 +50,4 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media(max-width:860px){.row,.cols,.work,form{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}
 .menu{display:block}nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:20px 24px;gap:16px;border-bottom:1px solid var(--line)}nav ul.open{display:flex}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+a.concept{display:block;text-decoration:none;color:inherit}a.concept:hover{border-style:solid;background:var(--cream)}
